@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+<style>
+    #parent,#child,#grandchild{
+        border:1px solid gray;
+        padding: 20px;
+    }
+</style>
+
+</head>
+<body class="container mt-5">
+
+
+
+    <div id="parent">
+        <h1>I am parent</h1>
+
+
+        <div id="child">
+            <h1> I am child</h1>
+
+            <div id="grandchild">
+                 <h1> I am grandchild</h1>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+
+<script>
+
+  
+document.getElementById("parent").addEventListener("click",function(e){
+    e.stopPropagation();
+    alert("I am parent");
+});
+
+document.getElementById("child").addEventListener("click",function(e){
+      e.stopPropagation();
+    alert("I am child");
+});
+
+document.getElementById("grandchild").addEventListener("click",function(e){
+      e.stopPropagation();
+    alert("I am grandchild");
+});
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+</head>
+<body class="container mt-5">
+
+
+<button class="btn btn-danger" onclick="addContent()">Message</button>
+
+<button class="btn btn-success" id="btn2">Click Me</button>
+
+<button class="btn btn-warning" id="btn3">Show Message</button>
+
+
+
+<p id="p1"></p>
+
+<p id="p2"></p>
+
+<p id="p3"></p>
+
+<script>
+
+
+function msg1()
+{
+    alert("hello1")
+}
+
+
+
+function msg2()
+{
+    alert("hello2");
+}
+
+
+document.getElementById("btn3").addEventListener("click",msg1);
+document.getElementById("btn3").addEventListener("click",msg2);
+
+
+function addContent(){
+
+    let p=document.getElementById("p1");
+    p.innerText="Hello Students";
+    p.style.color="red";
+    p.style.background="pink";
+    p.style.padding="10px";
+
+};
+
+
+
+document.getElementById("btn2").onclick=function(){
+    document.getElementById("p2").innerText=`Good Morning `;
+    document.getElementById("p2").classList.add("text-danger","bg-light");
+};
+
+
+document.getElementById("btn2").onclick=function(){
+    document.getElementById("p2").innerText=`Good Night `;
+    document.getElementById("p2").classList.add("text-danger","bg-light");
+};
+
+</script>
+
+</body>
+</html>
