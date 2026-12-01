@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+    .headingstyle{
+        color:red;
+        background-color: pink;
+        padding: 10px;
+        font-family: cursive;
+    }
+
+    .danger{
+        color:red;
+    }
+
+    .success{
+        color:green;
+    }
+    .text-center{
+        text-align: center;
+    }
+    .uppercase{
+        text-transform: capitalize;
+    }
+
+    .fontlook{
+        font-family: cursive;
+    }
+
+</style>
+    
+</head>
+<body>
+
+<p class="text-center success fontlook" id="p2">Hello students</p>
+    
+
+<h1 id="h1">Java Full Stack</h1>
+
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni culpa sit ipsa consequatur eius quam repudiandae quia deserunt! Corrupti repellat quas debitis possimus adipisci veniam praesentium voluptatum velit nesciunt minima quibusdam, eum in neque illum porro excepturi sapiente suscipit non quidem! Modi officia neque ut sequi amet magni excepturi reiciendis?</p>
+
+<p id="p1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse quos incidunt quaerat et sint, molestias sed nesciunt totam qui vitae excepturi. Quisquam et eaque vero fugit ratione molestiae nisi aliquam qui illo. Soluta eius minus voluptatibus a excepturi quidem praesentium.</p>
+
+<p class="danger" id="p3">Good Morning</p>
+
+<script>
+
+let p3=document.getElementById("p3");
+p3.className="fontlook";
+
+
+//className
+document.getElementById("h1").className="headingstyle";
+document.getElementById("p1").className="danger text-center uppercase";
+
+let p2=document.getElementById("p2");
+console.log(p2.className);
+
+//classList()=>add,remove,replace,check
+
+
+</script>
+
+</body>
+</html>

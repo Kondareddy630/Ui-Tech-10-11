@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ui Technologies</title>
+</head>
+<body>
+
+
+
+<p>Para1</p>
+<p>Para2</p>
+<p>Para3</p>
+<p>Para4</p>
+<p>Para5</p>
+
+<script>
+
+let plist=document.getElementsByTagName("p");
+console.log(plist.length);// html collection
+
+let mylist=document.querySelectorAll("p");
+console.log(mylist.length);// node collection
+
+let p=document.createElement("p"); // <p>para6</p>
+document.body.appendChild(p);
+
+console.log("html collection",plist.length);// reflect
+console.log("node collection",mylist.length);// no reflect
+
+
+
+
+</script>
+    
+</body>
+</html>

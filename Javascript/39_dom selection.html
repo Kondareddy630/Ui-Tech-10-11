@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ui Technologies</title>
+</head>
+<body>
+
+
+<h1 id="heading">Java Full Stack</h1>
+
+
+<img src="../images/baby1.jpg" width="100px" height="100px" class="img">
+<img src="../images/baby2.jpg" width="100px" height="100px" class="img">  
+<img src="../images/food4.jpg" width="100px" height="100px" class="img">
+<img src="../images/food2.jpg" width="100px" height="100px" class="img">
+
+<p>Para1</p>
+<p>Para2</p>
+<p>Para3</p>
+<p>Para4</p>
+<p>Para5</p>
+
+
+<div>
+    <input type="checkbox" value="html" name="course"><label>Java</label>
+</div>
+
+
+<div>
+    <input type="checkbox" value="html" name="course"><label>Python</label>
+</div>
+
+
+
+<div>
+    <input type="checkbox" value="html" name="course"><label>Ui</label>
+</div>
+
+<ul>
+<li>Html</li>
+<li>Css</li>
+<li>Javascript</li>
+<li>Bootstrap</li>
+</ul>
+
+
+<script>
+
+let item=document.querySelector('ul li');
+console.log(item);
+
+//querySelectorAll()
+
+
+let items=document.querySelectorAll("p");
+console.log(items);
+
+items.forEach(function(ele){
+    console.log(ele);
+
+});
+
+let myimages=document.querySelectorAll("img");
+console.log(myimages);
+
+myimages.forEach(function(img){
+
+    console.log(img);
+});
+
+//dom selections
+
+
+//querySelector()=>id,classs,tagname
+
+let heading=document.querySelector("#heading");
+console.log(heading);
+
+
+let myimage=document.querySelector(".img");
+console.log(myimage);
+
+let mypara=document.querySelector("p");
+console.log(mypara);
+
+
+
+
+//Name()
+
+let names=document.getElementsByName("course");
+console.log(names);
+
+names.forEach(function(name){
+    console.log(name);
+
+});
+
+//tagName()
+
+let paras=document.getElementsByTagName("p");
+console.log(paras);
+
+Array.from(paras).forEach(function(e){
+    console.log(e);
+})
+
+//based on id
+
+let element=document.getElementById("heading");
+console.log(element);
+
+//based className
+
+let images=document.getElementsByClassName("img");
+console.log(images);
+
+console.log(images[0]);
+console.log(images[1]);
+console.log(images[2]);
+console.log(images[3]);
+
+// images.forEach(function(img){
+//     console.log(img);
+// });
+
+
+for(let i=0;i<images.length;i++)
+{
+    console.log(images[i]);
+}
+
+let nodeCollection=Array.from(images);
+console.log(nodeCollection);
+
+nodeCollection.forEach(function(ele){
+    console.log(ele);
+});
+
+[...images].map(function(ele){
+
+    console.log(ele);
+})
+
+</script>
+    
+</body>
+</html>

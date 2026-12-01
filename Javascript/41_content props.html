@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ui Technologies</title>
+</head>
+<body leftmargin="100px">
+
+
+<h1 id="h1">Java Full Stack</h1>
+
+<div id="container">
+
+    <p>Hello students</p>
+    <p>Java Full Stack</p>
+    <h4>Python Full Stack</h4>
+
+</div>
+
+
+<p id="p1"></p>
+
+<p id="p2"></p>
+
+
+<p id="p3"></p>
+
+
+<div id="container1">
+
+    <p>Para1</p>
+    <p>Para2</p>
+    <span style="display: none;">Hello</span>
+
+</div>
+
+
+<h2>Ui Technologies</h2>
+
+<ol id="list1">
+    
+</ol>
+
+
+<select id="list2">
+</select>
+
+<table>
+    
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Course</th>
+            <th>Fees</th>
+        </tr>
+    </thead>
+
+    <tbody id="data">
+
+    </tbody>
+
+</table>
+
+
+<p id="p11">Java Full Stack </p>
+
+<p id="p12">Java Full Stack </p>
+
+<script>
+
+document.getElementById("p12").outerText="Hello students";
+
+
+    document.getElementById("p11").outerHTML ="<h2>Ui Full Stack</h2>"
+
+let students=[
+    {sid:101,name:"a",course:"java",fees:1000},
+    {sid:102,name:"b",course:"python",fees:5000},
+    {sid:103,name:"c",course:"ui tech",fees:4000},
+    {sid:104,name:"d",course:"java",fees:9000}
+]
+
+students.map((s)=>{
+
+    document.getElementById("data").innerHTML += `
+
+      <tr>
+         <td>${s.sid}</td>
+         <td>${s.name}</td>
+         <td>${s.course}</td>
+         <td>${s.fees}</td>
+      </tr>
+    
+    
+    `
+
+});
+
+
+
+
+let numbers=[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20];
+
+numbers.map((num)=>{
+          document.getElementById("list2").innerHTML +=`<option>${num}</option>`
+});
+
+
+
+let technologies=["html","css","javascript","react","angular","node js","express js"];
+
+technologies.map((tech)=>{
+   
+  document.getElementById("list1").innerHTML  += `<li>${tech}</li>`;
+
+});
+
+
+
+//content props: innerText,innerHTML,textContent,outerHTML,outertext
+
+
+let x=document.getElementById("container1").innerText;
+let y=document.getElementById("container1").textContent;
+let z=document.getElementById("container1").innerHTML;
+console.log(x,y,z);
+
+
+
+//innerText
+let r1=document.getElementById("h1").innerText;
+console.log(r1);
+
+
+let r2=document.getElementById("container").innerText;
+console.log(r2);
+
+document.getElementById("p1").innerText="&#8377;5000";
+document.getElementById("p2").innerText=" <b><u>Hello students</u></b>";
+
+//innerHTML
+
+document.getElementById("p3").innerHTML="<b><u>Hello Students</u></b>";
+let r3=document.getElementById("container").innerHTML;
+console.log(r3);
+
+
+
+
+</script>
+    
+</body>
+</html>

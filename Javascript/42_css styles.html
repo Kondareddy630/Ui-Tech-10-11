@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ui Technologies</title>
+    <style>
+        .mystyle{
+            
+            color:green;
+            background-color: blue;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body leftmargin="100px">
+
+
+
+<h1 id="h1"></h1>
+
+<p id="hello"></p>
+
+<p id="hai"></p>
+
+
+<h1 id="heading"></h1>
+
+<p id="p1">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Asperiores quidem, vero ipsa distinctio perspiciatis quas velit temporibus harum ut perferendis nam, earum repudiandae inventore animi exercitationem, accusamus hic officia in!</p>
+
+<h2 style="color:blue;text-align: center;padding:10px" id="h2">Hello Students</h2>
+
+<p class="mystyle" id="para2">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Laboriosam est perferendis optio doloremque dolorem, eius modi odit aspernatur earum sint placeat minus voluptatem deserunt quae cum in omnis repudiandae molestias.</p>
+
+<script>
+
+//get a styles
+
+
+let para2=document.getElementById("para2");
+
+let getstyle=getComputedStyle(para2);
+console.log(getstyle.color,getstyle.backgroundColor,getstyle.padding);
+
+
+let myh2=document.getElementById("h2");
+console.log(myh2.style.color);
+console.log(myh2.style.textAlign);
+console.log(myh2.style.padding);
+// style,csstext, getcomputedstyle()(read only)
+
+let h1=document.getElementById("h1");
+h1.innerText="Java Full Stack";
+
+let p=document.getElementById("hello");
+p.innerHTML="<b>Hello Stundets</b>";
+
+let p1=document.getElementById("hai");
+p1.textContent="Good morning";
+
+let myheading=document.getElementById("heading");
+myheading.innerText="Java Full Stack";
+
+//style
+
+myheading.style.color="red";
+myheading.style.textAlign="center";
+myheading.style.backgroundColor="pink";
+myheading.style.padding="10px";
+myheading.style.boxShadow="4px 4px 4px black";
+myheading.style.borderRadius="10px";
+
+
+//csstext
+
+let para=document.getElementById("p1");
+
+para.style.cssText=`
+color:green;
+background-color:lightgreen;
+text-align:justify;
+padding:20px;
+border-radius:10px;
+box-shadow:4px 4px 4px black;
+font-family:cursive;
+
+`;
+
+
+
+
+</script>
+    
+</body>
+</html>
