@@ -21,11 +21,19 @@
         text-align: center;
     }
     .uppercase{
-        text-transform: capitalize;
+        text-transform:uppercase;
     }
 
     .fontlook{
         font-family: cursive;
+    }
+
+    .bgpink{
+        background-color: pink;
+    }
+
+    .mypadding{
+        padding: 10px;
     }
 
 </style>
@@ -33,9 +41,12 @@
 </head>
 <body>
 
-<p class="text-center success fontlook" id="p2">Hello students</p>
-    
+<p id="hello" class="danger">Hello students</p>
 
+
+
+
+<p class="text-center success fontlook" id="p2">Hello students</p>
 <h1 id="h1">Java Full Stack</h1>
 
 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni culpa sit ipsa consequatur eius quam repudiandae quia deserunt! Corrupti repellat quas debitis possimus adipisci veniam praesentium voluptatum velit nesciunt minima quibusdam, eum in neque illum porro excepturi sapiente suscipit non quidem! Modi officia neque ut sequi amet magni excepturi reiciendis?</p>
@@ -44,7 +55,26 @@
 
 <p class="danger" id="p3">Good Morning</p>
 
+
+
+
 <script>
+
+let myele=document.getElementById("hello");
+myele.className="text-center uppercase";
+
+//classList()
+
+myele.classList.add("fontlook","bgpink","mypadding","success");
+myele.classList.remove("fontlook");
+myele.classList.remove("bgpink");
+
+myele.classList.toggle("success");
+myele.classList.toggle("success");
+
+console.log(myele.classList.contains("success"));
+console.log(myele.classList.contains("bgink]"));
+
 
 let p3=document.getElementById("p3");
 p3.className="fontlook";
@@ -57,7 +87,10 @@ document.getElementById("p1").className="danger text-center uppercase";
 let p2=document.getElementById("p2");
 console.log(p2.className);
 
-//classList()=>add,remove,replace,check
+//classList()=>add(),remove(),replace(),toggle()
+
+
+
 
 
 </script>

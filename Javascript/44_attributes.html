@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+
+</style>
+    
+</head>
+<body>
+
+
+<img src="../images/baby3.jpg" width="200px" height="200px" id="img1">
+
+<img id="img2">
+
+
+<script>
+
+let img2=document.getElementById("img2");
+
+console.log(img2.hasAttributes());
+
+//getAttribute()
+
+let img=document.getElementById("img1");
+console.log(img.getAttribute("src"));
+console.log(img.getAttribute("width"));
+console.log(img.getAttribute("height"));
+console.log(img.getAttribute("id"));
+
+//setAttribute()
+
+img.setAttribute("alt","Image not found");
+img.setAttribute("src","../images/food10.jpg");
+
+
+// removeAttribute()
+
+img.removeAttribute("alt");
+
+// toggleAttribute()
+
+img.toggleAttribute("alt");
+img.toggleAttribute("alt");
+
+//hasAttribute()
+console.log(img.hasAttribute("src"));
+console.log(img.hasAttribute("title"));
+
+
+</script>
+
+</body>
+</html>

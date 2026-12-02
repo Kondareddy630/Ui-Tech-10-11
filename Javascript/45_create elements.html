@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+
+</style>
+    
+</head>
+<body>
+
+
+<ol id="list1">
+    <li>html</li>
+    <li>Css</li>
+</ol>
+
+
+<script>
+
+let newli=document.createElement("li");
+newli.innerText="Node js";
+document.getElementById("list1").appendChild(newli);
+
+let myli=document.createElement("li");
+myli.innerText="React";
+document.getElementById("list1").prepend(myli);
+
+
+let myli3=document.createElement("li");
+let myli4=document.createElement("li");
+let myli5=document.createElement("li");
+
+myli3.innerText="Java";
+myli4.innerText=".Net";
+myli5.innerText="Oracle";
+
+
+document.getElementById("list1").append(myli3,myli4,myli5);
+
+myli4.remove();
+myli5.remove();
+
+//createElement()
+
+let h1=document.createElement("h1"); //<h1></h1>
+let p=document.createElement("p");
+let div=document.createElement("div");
+
+
+h1.innerText="Java Full Stack";
+p.innerText="Hello Students";
+div.innerText="Good morning";
+
+
+
+document.body.appendChild(h1);
+document.body.appendChild(p);
+document.body.appendChild(div);
+
+
+</script>
+
+</body>
+</html>
