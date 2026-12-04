@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+
+</style>
+    
+</head>
+<body>
+
+
+<button class="btn btn-primary" name="hello" id="btn1">Click</button>
+
+
+
+
+<script>
+
+document.getElementById("btn1").addEventListener("click",function(e){
+
+    console.log(e.target);
+    console.log(e.target.className);
+    console.log(e.target.name);
+    console.log(e.target.tagName);
+    console.log(e.target.innerText);
+    console.log(e.target.id);
+    console.log(e.currentTarget);
+
+     console.log(e.clientX);
+     console.log(e.clientY);
+     console.log(e.ctrlKey);
+     console.log(e.altKey);
+     console.log(e.shiftKey);
+     console.log(e.preventDefault());
+     console.log(e.stopPropagation());
+     console.log(e.stopImmediatePropagation());
+    
+});
+
+
+</script>
+
+</body>
+</html>

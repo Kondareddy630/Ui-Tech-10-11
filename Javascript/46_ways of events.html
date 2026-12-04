@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+
+</style>
+    
+</head>
+<body>
+
+<button onclick="showMessage()">Show Content</button>
+
+<button id="btn1">Click</button>
+
+
+<button id="btn2">Click Me</button>
+
+<button id="btn3">Multiple</button>
+
+<p id="p1"></p>
+
+
+
+<script>
+
+
+document.getElementById("btn3").addEventListener("click",function(){
+
+    alert("Hello students");
+});
+
+document.getElementById("btn3").addEventListener("click",function(){
+
+    alert("Bye students!!1");
+});
+
+
+document.getElementById("btn2").addEventListener("click",function(){
+    document.getElementById("p1").innerText="Good morning";
+});
+
+
+
+document.getElementById("btn1").onclick=function(){
+        let p=document.getElementById("p1");
+        p.innerHTML="<b>Advanced Happy New year</b>";
+        p.style.color="green";
+        p.style.fontFamily="cursive";
+        p.style.fontSize="20px",
+        p.style.textShadow="1px 1px 1px blue";
+};
+
+document.getElementById("btn1").onclick=function(){
+
+        let p=document.getElementById("p1");
+        p.innerHTML="<b>Bye!!! 2026 year</b>";
+        p.style.color="green";
+        p.style.fontFamily="cursive";
+        p.style.fontSize="20px",
+        p.style.textShadow="1px 1px 1px blue";
+
+};
+
+
+function showMessage()
+{
+
+    let p=document.getElementById("p1");
+    p.innerText="Hello students good morning.....";
+    p.style.color="red";
+    p.style.fontFamily="cursive";
+
+}
+
+</script>
+
+</body>
+</html>

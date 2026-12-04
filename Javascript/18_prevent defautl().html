@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+
+</style>
+    
+</head>
+<body>
+
+
+
+
+<form id="login">
+
+    <div>
+        <input type="text" placeholder="Username" id="t1">
+    </div>
+
+    <div>
+        <input type="password" placeholder="Password" id="t2">
+    </div>
+
+    <div>
+        <input type="submit" value="Login">
+    </div>
+
+</form>
+
+
+<script>
+
+    document.getElementById("login").addEventListener("click",function(e){
+
+        e.preventDefault();// never refresh the webpage
+
+        let username=document.getElementById("t1").value;
+        let password=document.getElementById("t2").value;
+
+        console.log(`
+        Username:${username},
+        Password:${password}
+                `)
+    })
+
+</script>
+
+</body>
+</html>

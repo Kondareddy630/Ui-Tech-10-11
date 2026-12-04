@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+#parent,#child,#grandchild{
+    border:1px solid grey;
+    padding: 20px;
+}
+
+</style>
+    
+</head>
+<body>
+
+
+<div id="parent">
+    <h2>I am Parent</h2>
+
+    <div id="child">
+         <h2>I am Child</h2>
+          
+         <div id="grandchild">
+            <h2>Grandchild</h2>
+         </div>
+
+    </div>
+
+</div>
+
+
+</form>
+
+
+<script>
+
+document.getElementById("parent").addEventListener("click",function(){
+    alert("Hello i am parent!!!!");
+},false);
+
+
+document.getElementById("child").addEventListener("click",function(){
+    alert("Hello i am child!!!");
+},false);
+  
+document.getElementById("grandchild").addEventListener("click",function(){
+    alert("Hello i am grandchild!!!");
+},false);
+</script>
+
+</body>
+</html>

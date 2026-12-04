@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+#parent,#child,#grandchild{
+    border:1px solid grey;
+    padding: 20px;
+}
+
+</style>
+    
+</head>
+<body>
+
+
+
+<button id="btn1">Click</button>
+
+
+</form>
+
+
+<script>
+
+document.getElementById("btn1").addEventListener("click",function(e){
+
+    e.stopImmediatePropagation();
+    alert("one............");
+});
+
+
+document.getElementById("btn1").addEventListener("click",function(){
+    alert("two............")
+});
+
+document.getElementById("btn1").addEventListener("click",function(){
+    alert("three............")
+});
+
+</script>
+
+</body>
+</html>
